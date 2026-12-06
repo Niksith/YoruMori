@@ -1,0 +1,62 @@
+/**
+ * @name YoruMori
+ * @author YourName
+ * @description A cozy anime night-forest theme.
+ * @version 1.0.0
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap");
+
+/* YoruMori theme variables */
+:root {
+    --ym-background: #090b18;
+    --ym-surface: #14172a;
+    --ym-accent: #b9a4e8;
+    --ym-highlight: #f3bd83;
+    --ym-text: #eeeaf8;
+}
+/* YoruMori background */
+body {
+    background-image: url("./assets/background/yorumori-bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/* YoruMori - Dark forest panels */
+.theme-dark {
+    --background-primary: rgba(9, 11, 24, 0.88);
+    --background-secondary: rgba(20, 23, 42, 0.85);
+    --background-secondary-alt: rgba(25, 28, 48, 0.90);
+    --background-tertiary: rgba(7, 9, 19, 0.95);
+
+    --text-normal: #eeeaf8;
+    --text-muted: #aaa3c2;
+    --header-primary: #f3edff;
+    --header-secondary: #c7bddf;
+
+    --brand-experiment: #b9a4e8;
+    --brand-experiment-560: #a58bdc;
+}
+/* YoruMori - Soft rounded UI */
+* {
+    scrollbar-color: #66558f transparent;
+}
+
+[class*="sidebar"],
+[class*="chat"],
+[class*="members"],
+[class*="container"] {
+    border-radius: 12px;
+}
+
+/* Message text */
+.markup-eYLPri {
+    color: #eeeaf8;
+}
+
+/* Subtle lavender selection */
+::selection {
+    background: #806bb5;
+    color: #ffffff;
+}
