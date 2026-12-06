@@ -2,31 +2,33 @@
 /**
  * @name YoruMori
  * @author Niksith
- * @description Cozy anime night-forest theme for Vencord
- * @version 1.5.0
+ * @description Cozy anime night-forest theme with subtle lavender icon glow
+ * @version 1.10.2
  */
 
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap");
 
 /* =====================================
-   YORUMORI COLOUR PALETTE
+   LAVENDER NEON PALETTE
 ===================================== */
 
 :root,
 .theme-dark {
     --ym-wallpaper: url("https://raw.githubusercontent.com/Niksith/YoruMori/main/assets/background/yorumori-bg.png.png");
 
-    --ym-accent: #b9a4e8;
+    --ym-accent: #d5bcff;
     --ym-highlight: #f3bd83;
-    --ym-text: #eeeaf8;
+    --ym-text: #f5efff;
 
-    /* Main panels: 45% transparent */
+    --ym-neon: #c49aff;
+    --ym-neon-bright: #e1caff;
+    --ym-neon-deep: #9665ed;
+
     --background-primary: rgba(9, 11, 24, 0.55);
     --background-secondary: rgba(20, 23, 42, 0.55);
     --background-secondary-alt: rgba(25, 28, 48, 0.55);
     --background-tertiary: rgba(7, 9, 19, 0.55);
 
-    /* Newer Discord background variables */
     --background-base-lowest: rgba(9, 11, 24, 0.55);
     --background-base-lower: rgba(9, 11, 24, 0.55);
     --background-base-low: rgba(20, 23, 42, 0.55);
@@ -34,15 +36,14 @@
     --background-surface-high: rgba(25, 28, 48, 0.55);
     --background-surface-higher: rgba(25, 28, 48, 0.60);
 
-    /* Text */
-    --text-normal: #eeeaf8;
-    --text-muted: #c0b8d5;
-    --header-primary: #f3edff;
-    --header-secondary: #d1c7e6;
+    --text-normal: #f5efff;
+    --text-muted: #cfc2e8;
+    --header-primary: #ffffff;
+    --header-secondary: #ded2f5;
 
-    /* Accent */
-    --brand-experiment: #b9a4e8;
-    --brand-experiment-560: #a58bdc;
+    --brand-experiment: #c49aff;
+    --brand-experiment-560: #b58aff;
+    --brand-experiment-600: #a47aee;
 }
 
 /* =====================================
@@ -53,7 +54,7 @@ html,
 body {
     min-height: 100%;
     background: transparent !important;
-    font-family: "Nunito", sans-serif;
+    font-family: "Nunito", sans-serif !important;
 }
 
 body {
@@ -64,16 +65,12 @@ body {
     background-attachment: fixed !important;
 }
 
-/* =====================================
-   DISCORD APPLICATION
-===================================== */
-
 #app-mount {
     background: transparent !important;
 }
 
 /* =====================================
-   DISCORD PANEL COLOURS
+   GLASS PANELS
 ===================================== */
 
 .theme-dark {
@@ -83,48 +80,176 @@ body {
     --background-tertiary: rgba(7, 9, 19, 0.55);
 }
 
-/* =====================================
-   CHAT AREA
-===================================== */
+[class*="sidebar_"],
+[class*="members_"] {
+    background: rgba(9, 11, 24, 0.55) !important;
+}
 
 [class*="chatContent_"] {
-    background: rgba(9, 11, 24, 0.28);
+    background: rgba(9, 11, 24, 0.28) !important;
 }
 
 [class*="chat_"] {
-    background: transparent;
+    background: transparent !important;
 }
 
 /* =====================================
-   SERVER AND CHANNEL SIDEBARS
+   LAVENDER MESSAGE HIGHLIGHTS
 ===================================== */
 
-[class*="sidebar_"] {
-    background: rgba(9, 11, 24, 0.55);
+[class*="messageListItem_"] {
+    padding-top: 3px;
+    padding-bottom: 3px;
 }
-
-/* =====================================
-   MEMBER LIST
-===================================== */
-
-[class*="members_"] {
-    background: rgba(9, 11, 24, 0.55);
-}
-
-/* =====================================
-   MESSAGE HOVER EFFECT
-===================================== */
 
 [class*="message_"] {
-    transition: background-color 0.2s ease;
+    border-radius: 10px !important;
+    transition:
+        background-color 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 [class*="message_"]:hover {
-    background-color: rgba(185, 164, 232, 0.10);
+    background-color: rgba(190, 145, 255, 0.13) !important;
+    box-shadow:
+        inset 3px 0 0 rgba(210, 180, 255, 0.95),
+        0 0 12px rgba(190, 145, 255, 0.20);
+}
+
+[class*="message_"][data-is-self="true"] {
+    background-color: rgba(190, 145, 255, 0.09) !important;
 }
 
 /* =====================================
-   TEXT STYLING
+   PROFILE GLASSMORPHISM
+===================================== */
+
+[class*="userPopoutOuter_"],
+[class*="userPopout_"],
+[class*="userProfileModalInner_"] {
+    background: rgba(15, 17, 35, 0.68) !important;
+
+    backdrop-filter: blur(20px) saturate(160%) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+
+    border: 1px solid rgba(210, 180, 255, 0.65) !important;
+    border-radius: 16px !important;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.35),
+        0 0 16px rgba(190, 145, 255, 0.35),
+        0 0 35px rgba(190, 145, 255, 0.25) !important;
+}
+
+[class*="userPopoutInner_"] {
+    background: rgba(20, 23, 42, 0.30) !important;
+    border-radius: 15px !important;
+}
+
+[class*="userProfileModalInner_"] [class*="overlayBackground_"],
+[class*="userProfileModalInner_"] [class*="section_"] {
+    background-color: rgba(20, 23, 42, 0.35) !important;
+}
+
+/* =====================================
+   SUBTLE LAVENDER ICON COLOURS
+===================================== */
+
+/* Keep button backgrounds controlled by Discord.
+   Only change the icon colour. */
+
+button svg,
+[role="button"] svg,
+[class*="button_"] svg {
+    color: var(--ym-neon) !important;
+    transition:
+        color 0.2s ease,
+        filter 0.2s ease;
+}
+
+/* =====================================
+   SUBTLE ICON UNDERGLOW ON HOVER
+===================================== */
+
+button:hover svg,
+[role="button"]:hover svg,
+[class*="button_"]:hover svg {
+    color: var(--ym-neon-bright) !important;
+
+    filter:
+        drop-shadow(0 2px 3px rgba(196, 154, 255, 0.55))
+        drop-shadow(0 4px 5px rgba(150, 101, 237, 0.30));
+}
+
+/* =====================================
+   BUTTON UNDERGLOW
+===================================== */
+
+/* Icon buttons only — no permanent glow */
+
+button:has(svg),
+[role="button"]:has(svg) {
+    transition:
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+/* Gentle glow underneath when hovered */
+
+button:has(svg):hover,
+[role="button"]:has(svg):hover {
+    box-shadow:
+        0 3px 9px rgba(196, 154, 255, 0.16),
+        0 5px 14px rgba(150, 101, 237, 0.10);
+}
+
+/* Subtle click feedback */
+
+button:has(svg):active,
+[role="button"]:has(svg):active {
+    transform: scale(0.97);
+}
+
+/* =====================================
+   SECONDARY BUTTON DETAILS
+===================================== */
+
+[class*="lookOutlined_"] {
+    border-color: rgba(196, 154, 255, 0.35) !important;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+[class*="lookOutlined_"]:hover {
+    border-color: rgba(196, 154, 255, 0.70) !important;
+
+    box-shadow:
+        0 3px 9px rgba(196, 154, 255, 0.14);
+}
+
+/* =====================================
+   GLOBAL LAVENDER ACCENTS
+===================================== */
+
+:root {
+    --brand-experiment: #c49aff !important;
+    --brand-experiment-560: #b58aff !important;
+    --brand-experiment-600: #a47aee !important;
+}
+
+/* =====================================
+   AMBER ACCENTS
+===================================== */
+
+[class*="lookFilled_"][class*="colorYellow_"]:hover,
+[class*="lookFilled_"][class*="colorOrange_"]:hover {
+    box-shadow:
+        0 0 8px rgba(243, 189, 131, 0.25);
+}
+
+/* =====================================
+   TEXT
 ===================================== */
 
 .markup {
@@ -132,7 +257,7 @@ body {
 }
 
 ::selection {
-    background: #806bb5;
+    background: #9877d5;
     color: #ffffff;
 }
 
@@ -141,7 +266,7 @@ body {
 ===================================== */
 
 * {
-    scrollbar-color: #66558f transparent;
+    scrollbar-color: #9275c9 transparent;
 }
 
 /* =====================================
