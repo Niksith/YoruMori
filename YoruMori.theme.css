@@ -1,62 +1,155 @@
+
 /**
  * @name YoruMori
- * @author YourName
- * @description A cozy anime night-forest theme.
- * @version 1.0.0
+ * @author Niksith
+ * @description Cozy anime night-forest theme for Vencord
+ * @version 1.5.0
  */
 
-@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap");
 
-/* YoruMori theme variables */
-:root {
-    --ym-background: #090b18;
-    --ym-surface: #14172a;
+/* =====================================
+   YORUMORI COLOUR PALETTE
+===================================== */
+
+:root,
+.theme-dark {
+    --ym-wallpaper: url("https://raw.githubusercontent.com/Niksith/YoruMori/main/assets/background/yorumori-bg.png.png");
+
     --ym-accent: #b9a4e8;
     --ym-highlight: #f3bd83;
     --ym-text: #eeeaf8;
-}
-/* YoruMori background */
-body {
-    background-image: url("./assets/background/yorumori-bg.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-}
-/* YoruMori - Dark forest panels */
-.theme-dark {
-    --background-primary: rgba(9, 11, 24, 0.88);
-    --background-secondary: rgba(20, 23, 42, 0.85);
-    --background-secondary-alt: rgba(25, 28, 48, 0.90);
-    --background-tertiary: rgba(7, 9, 19, 0.95);
 
+    /* Main panels: 45% transparent */
+    --background-primary: rgba(9, 11, 24, 0.55);
+    --background-secondary: rgba(20, 23, 42, 0.55);
+    --background-secondary-alt: rgba(25, 28, 48, 0.55);
+    --background-tertiary: rgba(7, 9, 19, 0.55);
+
+    /* Newer Discord background variables */
+    --background-base-lowest: rgba(9, 11, 24, 0.55);
+    --background-base-lower: rgba(9, 11, 24, 0.55);
+    --background-base-low: rgba(20, 23, 42, 0.55);
+    --background-base: rgba(20, 23, 42, 0.55);
+    --background-surface-high: rgba(25, 28, 48, 0.55);
+    --background-surface-higher: rgba(25, 28, 48, 0.60);
+
+    /* Text */
     --text-normal: #eeeaf8;
-    --text-muted: #aaa3c2;
+    --text-muted: #c0b8d5;
     --header-primary: #f3edff;
-    --header-secondary: #c7bddf;
+    --header-secondary: #d1c7e6;
 
+    /* Accent */
     --brand-experiment: #b9a4e8;
     --brand-experiment-560: #a58bdc;
 }
-/* YoruMori - Soft rounded UI */
+
+/* =====================================
+   WALLPAPER
+===================================== */
+
+html,
+body {
+    min-height: 100%;
+    background: transparent !important;
+    font-family: "Nunito", sans-serif;
+}
+
+body {
+    background-image: var(--ym-wallpaper) !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+/* =====================================
+   DISCORD APPLICATION
+===================================== */
+
+#app-mount {
+    background: transparent !important;
+}
+
+/* =====================================
+   DISCORD PANEL COLOURS
+===================================== */
+
+.theme-dark {
+    --background-primary: rgba(9, 11, 24, 0.55);
+    --background-secondary: rgba(20, 23, 42, 0.55);
+    --background-secondary-alt: rgba(25, 28, 48, 0.55);
+    --background-tertiary: rgba(7, 9, 19, 0.55);
+}
+
+/* =====================================
+   CHAT AREA
+===================================== */
+
+[class*="chatContent_"] {
+    background: rgba(9, 11, 24, 0.28);
+}
+
+[class*="chat_"] {
+    background: transparent;
+}
+
+/* =====================================
+   SERVER AND CHANNEL SIDEBARS
+===================================== */
+
+[class*="sidebar_"] {
+    background: rgba(9, 11, 24, 0.55);
+}
+
+/* =====================================
+   MEMBER LIST
+===================================== */
+
+[class*="members_"] {
+    background: rgba(9, 11, 24, 0.55);
+}
+
+/* =====================================
+   MESSAGE HOVER EFFECT
+===================================== */
+
+[class*="message_"] {
+    transition: background-color 0.2s ease;
+}
+
+[class*="message_"]:hover {
+    background-color: rgba(185, 164, 232, 0.10);
+}
+
+/* =====================================
+   TEXT STYLING
+===================================== */
+
+.markup {
+    color: var(--ym-text);
+}
+
+::selection {
+    background: #806bb5;
+    color: #ffffff;
+}
+
+/* =====================================
+   SCROLLBARS
+===================================== */
+
 * {
     scrollbar-color: #66558f transparent;
 }
 
-[class*="sidebar"],
-[class*="chat"],
-[class*="members"],
-[class*="container"] {
+/* =====================================
+   ROUNDED CORNERS
+===================================== */
+
+[class*="sidebar_"],
+[class*="chatContent_"],
+[class*="members_"] {
     border-radius: 12px;
-}
-
-/* Message text */
-.markup-eYLPri {
-    color: #eeeaf8;
-}
-
-/* Subtle lavender selection */
-::selection {
-    background: #806bb5;
-    color: #ffffff;
 }
