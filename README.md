@@ -1,81 +1,157 @@
 # 🌙 YoruMori (夜森)
 
-*A cozy anime-inspired Discord theme.*
+**A collection of anime-inspired custom themes for Vencord.**
 
-YoruMori brings the peaceful atmosphere of a quiet night in the forest to Discord. Inspired by anime aesthetics, it combines an AMOLED dark interface, soft lavender accents, transparent panels, and subtle glowing effects.
+YoruMori brings different visual styles to Discord through custom wallpapers, dark interfaces, transparent panels, and carefully selected colour palettes. Each theme has its own visual identity.
 
-## ✨ Features
+## 🎨 Available Themes
 
-- 🌌 **Night Forest Aesthetic** — Custom forest-themed wallpaper.
-- 🖤 **AMOLED Dark Interface** — Deep navy and black tones.
-- 🪟 **Transparent Panels** — A layered, immersive appearance.
-- 💬 **Custom Message Styling** — Rounded message backgrounds and refined spacing.
-- 🧊 **Glassmorphism Profiles** — Frosted-glass styling for profile popouts and modals.
-- 💜 **Lavender Accents** — Soft lavender icons with subtle hover glow.
-- ✨ **Rounded UI Elements** — A smoother, more cohesive interface.
+### 1. YoruMori — Night Forest
 
-## 🚀 Quick Installation
+A cozy anime-inspired night forest theme with a dark AMOLED interface and soft lavender accents.
 
-Don't want to install the theme manually?
-
-**[Click here to open YoruMori.theme.css](https://raw.githubusercontent.com/Niksith/YoruMori/main/YoruMori.theme.css)**
-
-For Vencord users:
-1. Open the CSS link above.
-2. Copy the CSS content.
-3. Paste it into a new theme file named `YoruMori.theme.css` inside your Vencord Themes folder.
-4. Enable YoruMori in Discord under Vencord → Themes.
-
-## 📦 Manual Installation
-
-1. Make sure [Vencord](https://vencord.dev/) is installed.
-2. Visit the [YoruMori GitHub repository](https://github.com/Niksith/YoruMori).
-3. Download `YoruMori.theme.css`.
-4. Place it inside your Vencord Themes folder.
-5. Open Discord and enable **YoruMori** in Vencord's Themes settings.
-
-## 🖼️ Preview
-
-Screenshots will be added here as the theme develops.
-
-## 🛠️ Built With
-
-- CSS
-- Vencord
-- Visual Studio Code
-
-## 🌙 Theme Information
+**Features**
+- 🌌 Custom night forest wallpaper
+- 🖤 Deep navy and AMOLED-inspired dark interface
+- 🪟 Transparent interface panels
+- 💜 Lavender accents and subtle icon glow
+- 🧊 Glassmorphism styling for profiles and modals
+- 💬 Rounded message backgrounds and refined spacing
+- 🔤 Nunito typography
 
 | Detail | Value |
 |---|---|
-| Theme | YoruMori (夜森) |
-| Version | 1.10.2 |
+| File | `YoruMori.theme.css` |
+| Version | `1.10.2` |
 | Style | Anime / Night Forest |
-| Main Accent | Lavender |
+| Main accent | Lavender |
 | Interface | Dark / AMOLED |
+
+[View YoruMori CSS](https://github.com/Niksith/YoruMori/blob/main/YoruMori.theme.css)
+
+### 2. Sukuna — Cursed Domain
+
+Inspired by Sukuna from *Jujutsu Kaisen*, this theme combines a dark interface with crimson accents and slate-blue details.
+
+**Features**
+- 🔴 Crimson and red accent palette
+- 🖤 Pitch-black background styling
+- 🪟 Transparent glass-style interface panels
+- 🔵 Slate-blue highlights
+- ✨ Crimson message hover effects
+- 🔘 High-contrast buttons and voice controls
+- 🔤 Nunito typography
+
+| Detail | Value |
+|---|---|
+| File | `sukuna-theme.theme.css` |
+| Version | `1.1.0` |
+| Style | Anime / Sukuna |
+| Main accent | Crimson |
+| Secondary accent | Slate Blue |
+| Interface | Dark / Transparent |
+
+[View Sukuna CSS](https://github.com/Niksith/YoruMori/blob/main/sukuna-theme.theme.css)
+
+### 3. Nahida — Dendro Sky
+
+Inspired by Nahida from *Genshin Impact*, this theme combines a sky-inspired background with silver-grey details and sage-emerald accents.
+
+**Features**
+- ☁️ Sky-inspired wallpaper
+- 🩶 Silver-grey borders and highlights
+- 🌿 Sage-emerald buttons and interactive elements
+- 🪟 Approximately 80% transparency on main glass panels
+- 🌫️ Glassmorphism profile cards with blur effects
+- ✨ Silver-grey message hover highlights
+- 🎮 Customised voice and call controls
+- 🔤 Nunito typography
+
+| Detail | Value |
+|---|---|
+| File | `nahida.theme.css` |
+| Version | `1.2.0` |
+| Style | Anime / Nahida |
+| Main palette | Sky Blue |
+| Secondary palette | Silver Grey |
+| Accent | Sage Emerald |
+| Main panel transparency | Approximately 80% |
+
+[View Nahida CSS](https://github.com/Niksith/YoruMori/blob/main/nahida.theme.css)
+
+---
+
+## 🚀 Installation
+
+**Requirement:** Vencord must already be installed.
+
+### Method 1 — Install manually
+
+1. Open the CSS file for the theme you want.
+2. Click **Raw** to view the CSS source.
+3. Copy the CSS content.
+4. Open your Vencord Themes folder.
+5. Create a file using the matching filename:
+   - `YoruMori.theme.css`
+   - `sukuna-theme.theme.css`
+   - `nahida.theme.css`
+6. Paste the CSS into the file and save it.
+7. Open Discord.
+8. Navigate to **Vencord → Themes** and enable the theme.
+
+### Method 2 — Download from GitHub
+
+1. Visit the [YoruMori repository](https://github.com/Niksith/YoruMori).
+2. Open the CSS file you want.
+3. Download the file.
+4. Place it in your Vencord Themes folder.
+5. Enable it under **Vencord → Themes**.
+
+---
 
 ## 📁 Repository Structure
 
 ```text
 YoruMori/
-├── YoruMori.theme.css
 ├── assets/
-│   ├── background/
-│   ├── icons/
-│   └── decorations/
-├── screenshots/
-├── README.md
-└── LICENSE
+│   └── background/
+├── YoruMori.theme.css
+├── sukuna-theme.theme.css
+├── nahida.theme.css
+├── LICENSE
+└── README.md
 ```
-
-## 💜 Credits
-
-Created by **Niksith**.
-
-YoruMori is a personal theme project created to bring a calm, cozy night-time atmosphere to Discord.
-
-**Repository:** https://github.com/Niksith/YoruMori
 
 ---
 
-*Enjoy the quiet side of Discord. 夜森 🌙*
+## 🛠️ Built With
+
+- CSS3
+- Vencord
+- Google Fonts — Nunito
+- Visual Studio Code
+
+---
+
+## 👨‍💻 Author
+
+**Niksith**
+
+- GitHub: [@Niksith](https://github.com/Niksith)
+- Repository: [YoruMori](https://github.com/Niksith/YoruMori)
+
+---
+
+## ⚠️ Disclaimer
+
+YoruMori is an independent community project and is not affiliated with, endorsed by, or officially supported by Discord or Vencord.
+
+Third-party client modifications may be subject to the respective platforms' terms and policies.
+
+---
+
+<p align="center">
+  Made with 💜 by Niksith
+  <br>
+  <b>YoruMori — 夜森 🌙</b>
+</p>
