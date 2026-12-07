@@ -35,11 +35,10 @@ Inspired by Sukuna from *Jujutsu Kaisen*, this theme combines a dark interface w
 
 **Features**
 - 🔴 Crimson and red accent palette
-- 🖤 Pitch-black background styling
+- 🖤 Dark interface styling
 - 🪟 Transparent glass-style interface panels
 - 🔵 Slate-blue highlights
-- ✨ Crimson message hover effects
-- 🔘 High-contrast buttons and voice controls
+- ✨ Custom hover effects
 - 🔤 Nunito typography
 
 | Detail | Value |
@@ -49,7 +48,6 @@ Inspired by Sukuna from *Jujutsu Kaisen*, this theme combines a dark interface w
 | Style | Anime / Sukuna |
 | Main accent | Crimson |
 | Secondary accent | Slate Blue |
-| Interface | Dark / Transparent |
 
 [View Sukuna CSS](https://github.com/Niksith/YoruMori/blob/main/sukuna-theme.theme.css)
 
@@ -69,7 +67,7 @@ Inspired by Nahida from *Genshin Impact*, this theme combines a sky-inspired bac
 
 | Detail | Value |
 |---|---|
-| File | `nahida.theme.css` |
+| File | `Nahida.theme.css` |
 | Version | `1.2.0` |
 | Style | Anime / Nahida |
 | Main palette | Sky Blue |
@@ -77,7 +75,7 @@ Inspired by Nahida from *Genshin Impact*, this theme combines a sky-inspired bac
 | Accent | Sage Emerald |
 | Main panel transparency | Approximately 80% |
 
-[View Nahida CSS](https://github.com/Niksith/YoruMori/blob/main/nahida.theme.css)
+[View Nahida CSS](https://github.com/Niksith/YoruMori/blob/main/Nahida.theme.css)
 
 ---
 
@@ -91,10 +89,10 @@ Inspired by Nahida from *Genshin Impact*, this theme combines a sky-inspired bac
 2. Click **Raw** to view the CSS source.
 3. Copy the CSS content.
 4. Open your Vencord Themes folder.
-5. Create a file using the matching filename:
+5. Create a file using the exact matching filename:
    - `YoruMori.theme.css`
    - `sukuna-theme.theme.css`
-   - `nahida.theme.css`
+   - `Nahida.theme.css`
 6. Paste the CSS into the file and save it.
 7. Open Discord.
 8. Navigate to **Vencord → Themes** and enable the theme.
@@ -117,7 +115,7 @@ YoruMori/
 │   └── background/
 ├── YoruMori.theme.css
 ├── sukuna-theme.theme.css
-├── nahida.theme.css
+├── Nahida.theme.css
 ├── LICENSE
 └── README.md
 ```
