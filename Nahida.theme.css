@@ -1,48 +1,49 @@
 /**
  * @name Nahida Dendro Sky
  * @author Niksith
- * @description Sky-blue, Dendro emerald, and warm gold Nahida theme with 80% transparent glass panels
- * @version 1.0.0
+ * @description Sky-blue, silver-grey, and sage-emerald Nahida theme with 80% transparent glass panels
+ * @version 1.2.0
  */
 
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap");
 
 /* =====================================
-   NAHIDA SKY, DENDRO & GOLD PALETTE
+   NAHIDA SILVER-GREY & SAGE PALETTE
 ===================================== */
 
 :root,
 .theme-dark {
     --nh-wallpaper: url("https://cdn.discordapp.com/attachments/1349799039180210259/1579503946819571763/wallhaven-vp3qkl_1920x1200.png?ex=6b18132e&is=6b16c1ae&hm=76063b142031372ceda19866fe1a71d30ed7fc5e94fd49abfd954616efbc5638&");
 
-    --nh-dendro: #5ec764;
-    --nh-dendro-bright: #8cf292;
-    --nh-dendro-deep: #245c36;
-    --nh-gold: #e3c278;
-    --nh-sky-deep: #0c2238;
+    --nh-silver: #dce3f0;
+    --nh-silver-bright: #f2f6fc;
+    --nh-grey-border: rgba(208, 219, 235, 0.50);
+    --nh-grey-glow: rgba(208, 219, 235, 0.35);
+    --nh-sage: rgba(58, 125, 92, 0.88);
+    --nh-sage-hover: rgba(72, 150, 112, 0.95);
     --nh-text: #ffffff;
 
     /* 80% Transparent / 20% Opaque Deep Sky-Slate Tint */
-    --background-primary: rgba(10, 26, 44, 0.22);
-    --background-secondary: rgba(12, 32, 54, 0.24);
-    --background-secondary-alt: rgba(14, 38, 62, 0.28);
-    --background-tertiary: rgba(8, 22, 38, 0.25);
+    --background-primary: rgba(10, 24, 42, 0.22);
+    --background-secondary: rgba(12, 28, 50, 0.24);
+    --background-secondary-alt: rgba(14, 34, 58, 0.28);
+    --background-tertiary: rgba(8, 20, 36, 0.25);
 
-    --background-base-lowest: rgba(10, 26, 44, 0.22);
-    --background-base-lower: rgba(10, 26, 44, 0.22);
-    --background-base-low: rgba(12, 32, 54, 0.24);
-    --background-base: rgba(12, 32, 54, 0.24);
-    --background-surface-high: rgba(14, 38, 62, 0.28);
-    --background-surface-higher: rgba(14, 38, 62, 0.34);
+    --background-base-lowest: rgba(10, 24, 42, 0.22);
+    --background-base-lower: rgba(10, 24, 42, 0.22);
+    --background-base-low: rgba(12, 28, 50, 0.24);
+    --background-base: rgba(12, 28, 50, 0.24);
+    --background-surface-high: rgba(14, 34, 58, 0.28);
+    --background-surface-higher: rgba(14, 34, 58, 0.34);
 
     --text-normal: #ffffff;
-    --text-muted: #e2f2ff;
+    --text-muted: #dce6f7;
     --header-primary: #ffffff;
-    --header-secondary: #d9f7dc;
+    --header-secondary: #e2e8f2;
 
-    --brand-experiment: #4bb852;
-    --brand-experiment-560: #5ec764;
-    --brand-experiment-600: #358c3b;
+    --brand-experiment: #4f7ec4;
+    --brand-experiment-560: #6292d9;
+    --brand-experiment-600: #3d66a3;
 }
 
 /* =====================================
@@ -74,6 +75,7 @@ body {
 [class*="container_"],
 [class*="base_"],
 [class*="callContainer_"],
+[class*="wrapper_"][class*="minimum_"],
 [class*="root_"][class*="idle_"] {
     background: transparent !important;
 }
@@ -83,22 +85,22 @@ body {
 ===================================== */
 
 .theme-dark {
-    --background-primary: rgba(10, 26, 44, 0.20);
-    --background-secondary: rgba(12, 32, 54, 0.22);
-    --background-secondary-alt: rgba(14, 38, 62, 0.25);
-    --background-tertiary: rgba(8, 22, 38, 0.22);
-    --channeltextarea-background: rgba(12, 34, 56, 0.36);
+    --background-primary: rgba(10, 24, 42, 0.20);
+    --background-secondary: rgba(12, 28, 50, 0.22);
+    --background-secondary-alt: rgba(14, 34, 58, 0.25);
+    --background-tertiary: rgba(8, 20, 36, 0.22);
+    --channeltextarea-background: rgba(12, 30, 52, 0.38);
 }
 
 [class*="sidebar_"],
 [class*="members_"],
 [class*="privateChannels_"],
 [class*="scroller_"] {
-    background: rgba(10, 26, 44, 0.22) !important;
+    background: rgba(10, 24, 42, 0.22) !important;
 }
 
 [class*="chatContent_"] {
-    background: rgba(10, 26, 44, 0.20) !important;
+    background: rgba(10, 24, 42, 0.20) !important;
 }
 
 [class*="chat_"],
@@ -106,11 +108,11 @@ body {
 [class*="guilds_"],
 [class*="panels_"],
 [class*="title_"] {
-    background: rgba(8, 22, 38, 0.22) !important;
+    background: rgba(8, 20, 36, 0.22) !important;
 }
 
 /* =====================================
-   READABILITY SHADOW OVER BRIGHT SKY BLUE
+   READABILITY SHADOW OVER SKY BLUE
 ===================================== */
 
 [class*="messageContent_"],
@@ -118,11 +120,11 @@ body {
 [class*="channelName_"],
 [class*="name_"],
 [class*="title_"] {
-    text-shadow: 0 1px 4px rgba(6, 18, 32, 0.78);
+    text-shadow: 0 1px 4px rgba(6, 16, 30, 0.80);
 }
 
 /* =====================================
-   DENDRO MESSAGE HIGHLIGHTS
+   COOL SILVER-GREY MESSAGE HIGHLIGHTS
 ===================================== */
 
 [class*="messageListItem_"] {
@@ -138,14 +140,14 @@ body {
 }
 
 [class*="message_"]:hover {
-    background-color: rgba(14, 38, 62, 0.34) !important;
+    background-color: rgba(14, 34, 58, 0.34) !important;
     box-shadow:
-        inset 3px 0 0 rgba(140, 242, 146, 0.95),
-        0 0 12px rgba(94, 199, 100, 0.24);
+        inset 3px 0 0 rgba(220, 227, 240, 0.90),
+        0 0 12px rgba(208, 219, 235, 0.18);
 }
 
 [class*="message_"][data-is-self="true"] {
-    background-color: rgba(94, 199, 100, 0.14) !important;
+    background-color: rgba(197, 206, 240, 0.12) !important;
 }
 
 /* =====================================
@@ -155,39 +157,38 @@ body {
 [class*="userPopoutOuter_"],
 [class*="userPopout_"],
 [class*="userProfileModalInner_"] {
-    background: rgba(12, 32, 54, 0.72) !important;
+    background: rgba(12, 28, 50, 0.74) !important;
 
     backdrop-filter: blur(20px) saturate(160%) !important;
     -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
 
-    border: 1px solid rgba(227, 194, 120, 0.70) !important;
+    border: 1px solid var(--nh-grey-border) !important;
     border-radius: 16px !important;
 
     box-shadow:
-        0 8px 30px rgba(8, 22, 38, 0.45),
-        0 0 16px rgba(94, 199, 100, 0.35),
-        0 0 32px rgba(227, 194, 120, 0.22) !important;
+        0 8px 30px rgba(8, 20, 36, 0.45),
+        0 0 16px rgba(197, 206, 240, 0.24) !important;
 }
 
 [class*="userPopoutInner_"] {
-    background: rgba(14, 38, 62, 0.30) !important;
+    background: rgba(14, 34, 58, 0.30) !important;
     border-radius: 15px !important;
 }
 
 [class*="userProfileModalInner_"] [class*="overlayBackground_"],
 [class*="userProfileModalInner_"] [class*="section_"] {
-    background-color: rgba(14, 38, 62, 0.35) !important;
+    background-color: rgba(14, 34, 58, 0.35) !important;
 }
 
 /* =====================================
-   HIGH-CONTRAST BUTTONS & VOICE CONTROLS
+   UNIFIED BUTTONS & VOICE CONTROLS
 ===================================== */
 
-/* Primary Brand/Green Buttons (Dendro Emerald with Warm Gold Border) */
+/* Primary Brand/Action Buttons */
 [class*="lookFilled_"][class*="colorBrand_"],
 [class*="lookFilled_"][class*="colorGreen_"] {
-    background-color: rgba(53, 140, 59, 0.90) !important;
-    border: 1px solid rgba(227, 194, 120, 0.70) !important;
+    background-color: var(--nh-sage) !important;
+    border: 1px solid var(--nh-grey-border) !important;
     color: #ffffff !important;
     transition:
         background-color 0.2s ease,
@@ -196,16 +197,19 @@ body {
 
 [class*="lookFilled_"][class*="colorBrand_"]:hover,
 [class*="lookFilled_"][class*="colorGreen_"]:hover {
-    background-color: #4bb852 !important;
-    box-shadow: 0 0 14px rgba(140, 242, 146, 0.65) !important;
+    background-color: var(--nh-sage-hover) !important;
+    box-shadow: 0 0 12px var(--nh-grey-glow) !important;
 }
 
-/* Secondary & Voice Action Pill Buttons (Deep Sky-Navy with Gold Trim) */
+/* Bottom-Left Voice Pills AND Bottom-Center Call Controls (Matched Style) */
 [class*="lookFilled_"][class*="colorPrimary_"],
 [class*="actionButtons_"] button,
-[class*="button_"][class*="colorPrimary_"] {
-    background-color: rgba(12, 32, 54, 0.85) !important;
-    border: 1px solid rgba(227, 194, 120, 0.55) !important;
+[class*="button_"][class*="colorPrimary_"],
+[class*="centerButton_"],
+[class*="controlButton_"] > button,
+[class*="buttonSection_"] button {
+    background-color: var(--nh-sage) !important;
+    border: 1px solid var(--nh-grey-border) !important;
     color: #ffffff !important;
     transition:
         background-color 0.2s ease,
@@ -215,30 +219,38 @@ body {
 
 [class*="lookFilled_"][class*="colorPrimary_"]:hover,
 [class*="actionButtons_"] button:hover,
-[class*="button_"][class*="colorPrimary_"]:hover {
-    background-color: rgba(24, 58, 44, 0.90) !important;
-    border-color: var(--nh-dendro-bright) !important;
-    box-shadow: 0 0 10px rgba(94, 199, 100, 0.40) !important;
+[class*="button_"][class*="colorPrimary_"]:hover,
+[class*="centerButton_"]:hover,
+[class*="controlButton_"] > button:hover,
+[class*="buttonSection_"] button:hover {
+    background-color: var(--nh-sage-hover) !important;
+    border-color: var(--nh-silver-bright) !important;
+    box-shadow: 0 0 10px var(--nh-grey-glow) !important;
 }
 
-/* Icons Inside Dark Buttons -> Crisp Mint-White */
+/* Icons Inside All Filled & Voice Buttons -> Crisp White */
 [class*="actionButtons_"] button svg,
 [class*="lookFilled_"] svg,
-[class*="centerButton_"] svg {
-    color: #e6ffea !important;
+[class*="centerButton_"] svg,
+[class*="controlButton_"] button svg,
+[class*="buttonSection_"] button svg {
+    color: #ffffff !important;
 }
 
 [class*="actionButtons_"] button:hover svg,
 [class*="lookFilled_"]:hover svg,
-[class*="centerButton_"]:hover svg {
+[class*="centerButton_"]:hover svg,
+[class*="controlButton_"] button:hover svg,
+[class*="buttonSection_"] button:hover svg {
     color: #ffffff !important;
-    filter: drop-shadow(0 0 5px rgba(140, 242, 146, 0.85));
+    filter: drop-shadow(0 0 5px rgba(242, 246, 252, 0.75));
 }
 
-/* Disconnect / Danger Red Buttons -> Keep White Icon on Red Fill */
+/* Disconnect / Leave Call Red Button */
 [class*="colorRed_"],
 [class*="disconnect_"] {
-    background-color: #d93838 !important;
+    background-color: #c93b3b !important;
+    border: 1px solid rgba(255, 180, 180, 0.45) !important;
     color: #ffffff !important;
 }
 
@@ -247,25 +259,25 @@ body {
     color: #ffffff !important;
 }
 
-/* Outlined Buttons (Warm Gold Outline) */
+/* Outlined Buttons (Cool Silver-Grey Outline) */
 [class*="lookOutlined_"] {
-    border-color: rgba(227, 194, 120, 0.65) !important;
-    background-color: rgba(12, 32, 54, 0.45) !important;
-    color: #fff3d6 !important;
+    border-color: var(--nh-grey-border) !important;
+    background-color: rgba(12, 28, 50, 0.40) !important;
+    color: var(--nh-silver-bright) !important;
 }
 
 [class*="lookOutlined_"]:hover {
-    border-color: var(--nh-dendro-bright) !important;
-    background-color: rgba(53, 140, 59, 0.30) !important;
+    border-color: var(--nh-silver-bright) !important;
+    background-color: rgba(208, 219, 235, 0.18) !important;
     color: #ffffff !important;
 }
 
-/* Standard Unfilled Icon Buttons (Mint-Green with Deep Shadow for Sky Contrast) */
+/* Standard Unfilled Icon Buttons (Misty Silver-Grey with Bright White Hover) */
 button svg,
 [role="button"] svg,
 [class*="button_"] svg {
-    color: #9effa6 !important;
-    filter: drop-shadow(0 1px 2px rgba(8, 22, 38, 0.75));
+    color: var(--nh-silver) !important;
+    filter: drop-shadow(0 1px 2px rgba(8, 20, 36, 0.75));
     transition:
         color 0.2s ease,
         filter 0.2s ease;
@@ -274,10 +286,10 @@ button svg,
 button:hover svg,
 [role="button"]:hover svg,
 [class*="button_"]:hover svg {
-    color: #ffffff !important;
+    color: var(--nh-silver-bright) !important;
     filter:
-        drop-shadow(0 1px 3px rgba(8, 22, 38, 0.85))
-        drop-shadow(0 0 8px rgba(140, 242, 146, 0.80));
+        drop-shadow(0 1px 3px rgba(8, 20, 36, 0.85))
+        drop-shadow(0 0 7px rgba(220, 227, 240, 0.70));
 }
 
 button:has(svg):active,
@@ -286,18 +298,18 @@ button:has(svg):active,
 }
 
 /* =====================================
-   GLOBAL DENDRO ACCENTS & TEXT
+   GLOBAL SILVER-GREY ACCENTS & TEXT
 ===================================== */
 
 :root {
-    --brand-experiment: #4bb852 !important;
-    --brand-experiment-560: #5ec764 !important;
-    --brand-experiment-600: #358c3b !important;
+    --brand-experiment: #4f7ec4 !important;
+    --brand-experiment-560: #6292d9 !important;
+    --brand-experiment-600: #3d66a3 !important;
 }
 
 [class*="modeSelected_"] [class*="link_"] {
-    background-color: rgba(12, 32, 54, 0.45) !important;
-    border-left: 3px solid var(--nh-dendro-bright);
+    background-color: rgba(12, 28, 50, 0.42) !important;
+    border-left: 3px solid var(--nh-silver-bright);
 }
 
 .markup {
@@ -305,12 +317,12 @@ button:has(svg):active,
 }
 
 ::selection {
-    background: #358c3b;
+    background: #4f7ec4;
     color: #ffffff;
 }
 
 * {
-    scrollbar-color: #5ec764 transparent;
+    scrollbar-color: #a8b7cc transparent;
 }
 
 /* =====================================
