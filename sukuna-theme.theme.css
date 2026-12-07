@@ -1,0 +1,312 @@
+/**
+ * @name Sukuna Cursed Domain
+ * @author Niksith
+ * @description Pitch-black, crimson, and slate-blue Sukuna theme with 80% transparent glass panels and crisp button contrast
+ * @version 1.1.0
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap");
+
+/* =====================================
+   SUKUNA CRIMSON & SLATE PALETTE
+===================================== */
+
+:root,
+.theme-dark {
+    --sk-wallpaper: url("https://cdn.discordapp.com/attachments/1579418539557920780/1579418589717594133/jujutsu-kaisen-3840x2160-27211.png?ex=6b17c3af&is=6b16722f&hm=d4d91e47bc62dad45b8237b93ab13863199c74ced971c5cc78ea5bb628e186ca&");
+
+    --sk-accent: #ff5c5c;
+    --sk-highlight: #3b5278;
+    --sk-text: #f5f0f0;
+
+    --sk-crimson: #d92626;
+    --sk-crimson-bright: #ff3b3b;
+    --sk-crimson-deep: #7a0f0f;
+    --sk-slate: #141c29;
+
+    /* 80% Transparent / 20% Opaque Surface Variables */
+    --background-primary: rgba(5, 6, 9, 0.20);
+    --background-secondary: rgba(10, 13, 20, 0.20);
+    --background-secondary-alt: rgba(14, 18, 28, 0.22);
+    --background-tertiary: rgba(3, 3, 5, 0.20);
+
+    --background-base-lowest: rgba(5, 6, 9, 0.20);
+    --background-base-lower: rgba(5, 6, 9, 0.20);
+    --background-base-low: rgba(10, 13, 20, 0.20);
+    --background-base: rgba(10, 13, 20, 0.20);
+    --background-surface-high: rgba(14, 18, 28, 0.22);
+    --background-surface-higher: rgba(14, 18, 28, 0.28);
+
+    --text-normal: #f5f0f0;
+    --text-muted: #c7b8b8;
+    --header-primary: #ffffff;
+    --header-secondary: #e8d5d5;
+
+    --brand-experiment: #d92626;
+    --brand-experiment-560: #f03232;
+    --brand-experiment-600: #9e1717;
+}
+
+/* =====================================
+   WALLPAPER
+===================================== */
+
+html,
+body {
+    min-height: 100%;
+    background: transparent !important;
+    font-family: "Nunito", sans-serif !important;
+}
+
+body {
+    background-color: #030304 !important;
+    background-image: var(--sk-wallpaper) !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+#app-mount,
+[class*="appMount_"],
+[class*="app_"],
+[class*="bg_"],
+[class*="layers_"],
+[class*="layer_"],
+[class*="container_"],
+[class*="base_"],
+[class*="callContainer_"],
+[class*="root_"][class*="idle_"] {
+    background: transparent !important;
+}
+
+/* =====================================
+   80% TRANSPARENT GLASS PANELS (0.20 ALPHA)
+===================================== */
+
+.theme-dark {
+    --background-primary: rgba(5, 6, 9, 0.20);
+    --background-secondary: rgba(10, 13, 20, 0.20);
+    --background-secondary-alt: rgba(14, 18, 28, 0.22);
+    --background-tertiary: rgba(3, 3, 5, 0.20);
+    --channeltextarea-background: rgba(20, 28, 41, 0.25);
+}
+
+[class*="sidebar_"],
+[class*="members_"],
+[class*="privateChannels_"],
+[class*="scroller_"] {
+    background: rgba(5, 6, 9, 0.20) !important;
+}
+
+[class*="chatContent_"] {
+    background: rgba(5, 6, 9, 0.18) !important;
+}
+
+[class*="chat_"],
+[class*="content_"],
+[class*="guilds_"],
+[class*="panels_"],
+[class*="title_"] {
+    background: rgba(3, 3, 5, 0.20) !important;
+}
+
+/* =====================================
+   CRIMSON MESSAGE HIGHLIGHTS
+===================================== */
+
+[class*="messageListItem_"] {
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+[class*="message_"] {
+    border-radius: 10px !important;
+    transition:
+        background-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+[class*="message_"]:hover {
+    background-color: rgba(217, 38, 38, 0.14) !important;
+    box-shadow:
+        inset 3px 0 0 rgba(255, 59, 59, 0.95),
+        0 0 12px rgba(217, 38, 38, 0.22);
+}
+
+[class*="message_"][data-is-self="true"] {
+    background-color: rgba(217, 38, 38, 0.08) !important;
+}
+
+/* =====================================
+   PROFILE GLASSMORPHISM
+===================================== */
+
+[class*="userPopoutOuter_"],
+[class*="userPopout_"],
+[class*="userProfileModalInner_"] {
+    background: rgba(10, 13, 20, 0.68) !important;
+
+    backdrop-filter: blur(20px) saturate(160%) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(160%) !important;
+
+    border: 1px solid rgba(217, 38, 38, 0.65) !important;
+    border-radius: 16px !important;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.55),
+        0 0 16px rgba(217, 38, 38, 0.35),
+        0 0 35px rgba(122, 15, 15, 0.28) !important;
+}
+
+[class*="userPopoutInner_"] {
+    background: rgba(20, 28, 41, 0.28) !important;
+    border-radius: 15px !important;
+}
+
+[class*="userProfileModalInner_"] [class*="overlayBackground_"],
+[class*="userProfileModalInner_"] [class*="section_"] {
+    background-color: rgba(20, 28, 41, 0.32) !important;
+}
+
+/* =====================================
+   HIGH-CONTRAST BUTTONS & VOICE CONTROLS
+===================================== */
+
+/* Primary Brand/Green Buttons (Save, Send, Join) */
+[class*="lookFilled_"][class*="colorBrand_"],
+[class*="lookFilled_"][class*="colorGreen_"] {
+    background-color: rgba(217, 38, 38, 0.88) !important;
+    border: 1px solid rgba(255, 110, 110, 0.55) !important;
+    color: #ffffff !important;
+    transition:
+        background-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+[class*="lookFilled_"][class*="colorBrand_"]:hover,
+[class*="lookFilled_"][class*="colorGreen_"]:hover {
+    background-color: var(--sk-crimson-bright) !important;
+    box-shadow: 0 0 14px rgba(255, 59, 59, 0.60) !important;
+}
+
+/* Secondary & Voice Action Pill Buttons (Video, Screen Share, Soundboard, Activities) */
+[class*="lookFilled_"][class*="colorPrimary_"],
+[class*="actionButtons_"] button,
+[class*="button_"][class*="colorPrimary_"] {
+    background-color: rgba(16, 22, 34, 0.85) !important;
+    border: 1px solid rgba(217, 38, 38, 0.45) !important;
+    color: #f5f0f0 !important;
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+[class*="lookFilled_"][class*="colorPrimary_"]:hover,
+[class*="actionButtons_"] button:hover,
+[class*="button_"][class*="colorPrimary_"]:hover {
+    background-color: rgba(34, 20, 28, 0.92) !important;
+    border-color: var(--sk-crimson-bright) !important;
+    box-shadow: 0 0 10px rgba(217, 38, 38, 0.35) !important;
+}
+
+/* Icons Inside Dark Buttons & Voice Controls -> Crisp Light Coral/White */
+[class*="actionButtons_"] button svg,
+[class*="lookFilled_"] svg,
+[class*="centerButton_"] svg {
+    color: #ffe3e3 !important;
+}
+
+[class*="actionButtons_"] button:hover svg,
+[class*="lookFilled_"]:hover svg,
+[class*="centerButton_"]:hover svg {
+    color: #ffffff !important;
+    filter: drop-shadow(0 0 5px rgba(255, 59, 59, 0.85));
+}
+
+/* Disconnect / Danger Red Buttons -> Keep White Icon on Red Fill */
+[class*="colorRed_"],
+[class*="disconnect_"] {
+    background-color: #d92626 !important;
+    color: #ffffff !important;
+}
+
+[class*="colorRed_"] svg,
+[class*="disconnect_"] svg {
+    color: #ffffff !important;
+}
+
+/* Outlined Buttons */
+[class*="lookOutlined_"] {
+    border-color: rgba(217, 38, 38, 0.50) !important;
+    color: #ff7a7a !important;
+}
+
+[class*="lookOutlined_"]:hover {
+    border-color: var(--sk-crimson-bright) !important;
+    background-color: rgba(217, 38, 38, 0.18) !important;
+    color: #ffffff !important;
+}
+
+/* Standard Unfilled Icon Buttons (Mute, Deafen, Settings, Pin, Search) */
+button svg,
+[role="button"] svg,
+[class*="button_"] svg {
+    color: #ff5c5c !important;
+    transition:
+        color 0.2s ease,
+        filter 0.2s ease;
+}
+
+button:hover svg,
+[role="button"]:hover svg,
+[class*="button_"]:hover svg {
+    color: #ffffff !important;
+    filter:
+        drop-shadow(0 2px 4px rgba(255, 59, 59, 0.80))
+        drop-shadow(0 0 8px rgba(217, 38, 38, 0.55));
+}
+
+button:has(svg):active,
+[role="button"]:has(svg):active {
+    transform: scale(0.97);
+}
+
+/* =====================================
+   GLOBAL CRIMSON ACCENTS & TEXT
+===================================== */
+
+:root {
+    --brand-experiment: #d92626 !important;
+    --brand-experiment-560: #f03232 !important;
+    --brand-experiment-600: #9e1717 !important;
+}
+
+[class*="modeSelected_"] [class*="link_"] {
+    background-color: rgba(217, 38, 38, 0.20) !important;
+    border-left: 3px solid var(--sk-crimson-bright);
+}
+
+.markup {
+    color: var(--sk-text);
+}
+
+::selection {
+    background: #9e1717;
+    color: #ffffff;
+}
+
+* {
+    scrollbar-color: #9e1717 transparent;
+}
+
+/* =====================================
+   ROUNDED CORNERS
+===================================== */
+
+[class*="sidebar_"],
+[class*="chatContent_"],
+[class*="members_"] {
+    border-radius: 12px;
+}
